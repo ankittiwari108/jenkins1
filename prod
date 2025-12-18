@@ -1,0 +1,4 @@
+#!/bin/bash
+touch kavita.txt
+echo "hello this is pushed from my personal lap " > kavita.txt
+

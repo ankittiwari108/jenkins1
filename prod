@@ -2,3 +2,6 @@
 touch kavita.txt
 echo "hello this is pushed from my personal lap " > kavita.txt
 
+touch dev.txt
+echo "this push is from branch1" > dev.txt
+
